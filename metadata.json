@@ -1,0 +1,8 @@
+{
+  "name": "Warrior Realms: Battle Arena",
+  "description": "An action-packed arcade combat game featuring warrior selection, single-player campaigns, multiplayer duels, dynamic arena power-ups, and global leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
